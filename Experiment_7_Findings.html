@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><title>Experiment 7 · Water quality assessment</title>
+<style>
+*{box-sizing:border-box}body{max-width:890px;margin:45px auto;padding:0 30px 48px;font:16px/1.5 "Segoe UI",Arial,sans-serif;color:#193c49}header{border-top:6px solid #168487;padding-top:20px}small{color:#22777a;font-weight:650;letter-spacing:.07em}h1{font-size:36px;line-height:1.12;margin:8px 0 18px}h2{font-size:21px;margin:24px 0 8px}p{margin:6px 0 12px}table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}th,td{text-align:right;padding:7px 12px;border-bottom:1px solid #ccdadd}th:first-child,td:first-child{text-align:left}th{background:#e6f2f0}a{color:#006569}@media print{body{margin:0 auto;font-size:11pt}h2,header{break-after:avoid}table{break-inside:avoid}}</style>
+<header><small>EXPERIMENT 7 &nbsp; / &nbsp; TABLEAU</small><h1>Water quality assessment and safe drinking water analytics</h1>
+<p>Compare the recorded potability labels with two screening references and examine how nine measurements vary across samples. The source contains 3,276 samples, of which 1,278 are labelled potable (39.01%) and 1,998 non-potable (60.99%).</p></header>
+<h2>How to explore the workbook</h2>
+<p>Open <b>Water_Quality_Assessment.twbx</b> in Tableau and select the <b>Water Quality Assessment Dashboard</b> tab. Choose a potability, pH or TDS status to narrow the dashboard. Restore each control to <b>All</b> for the full sample. Open an individual worksheet tab to inspect a chart at full size.</p>
+<h2>What the screens found</h2>
+<table><thead><tr><th>Two-reference screening outcome</th><th>Labelled potable</th><th>Labelled non-potable</th><th>Total</th></tr></thead><tbody>
+<tr><td>Within selected references</td><td>0</td><td>1</td><td>1</td></tr>
+<tr><td>Requires further review</td><td>1,101</td><td>1,683</td><td>2,784</td></tr>
+<tr><td>Incomplete data</td><td>177</td><td>314</td><td>491</td></tr>
+</tbody></table>
+<p>Only one sample met both the pH reference of 6.5–8.5 and the dissolved-solids reference of 500 mg/L or less. The dataset labels it non-potable. These checks alone cannot establish drinking-water safety.</p>
+<h2>Parameter observations</h2>
+<p><b>pH.</b> Of 2,785 measured samples, 968 fell below 6.5, 1,328 were within the reference range and 489 exceeded 8.5. Readings extended from 0 to approximately 14. The group means were close (7.074 for potable and 7.085 for non-potable), so the mean alone masks the spread.</p>
+<p><b>Dissolved solids.</b> Readings ranged from 320.94 to 61,227.20. Applying the brief’s 500 mg/L reference flags 3,275 samples. Confirm the source units and sampling context before interpreting that result outside this exercise.</p>
+<p><b>Missing measurements.</b> There were 491 missing pH readings, 781 missing sulfate readings and 162 missing trihalomethane readings. Averages use available measurements, and the pH histogram omits missing values. All samples still count toward the potability KPIs.</p>
+<h2>How the views are calculated</h2>
+<p>The package includes the original ten-column CSV and a chart-ready table with one row per sample and parameter. Distinct sample IDs prevent double counting. The comparison chart gives means in each parameter’s original scale. The heat map shows the mean standardized reading by potability group, using the full dataset’s mean and sample standard deviation for each parameter. Zero denotes the overall parameter mean. The source supplies no locations.</p>
+<p><b>SDG connection.</b> The experiment illustrates water-quality monitoring for SDG 6 and awareness of drinking-water quality for SDG 3. Its connection to SDG 14 is methodological because the dataset contains no marine measurements.</p>
+<p>Source · <a href="https://www.kaggle.com/datasets/adityakadiwal/water-potability">Water Potability, Aditya Kadiwal, Kaggle</a></p></html>
